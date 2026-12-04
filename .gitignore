@@ -1,0 +1,29 @@
+# python bytecode / caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# editor / os junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# local-only state that shouldn't cross devices
+*.log
+*.tmp
+*.bak
+
+# working memory — regenerated per session, no semantic value across resets.
+# the meaningful brain state lives in memories_v2 / journal / opinions /
+# relationship / narratives / soul. these two are bookkeeping.
+last_state.json
+session_state.json
+gestures_log.json
+.claude/hooks/.last_message_time
+
+# heartbeat — regenerated every boot, causes stop-hook noise
+cali_heartbeat.json
+session_state.json
